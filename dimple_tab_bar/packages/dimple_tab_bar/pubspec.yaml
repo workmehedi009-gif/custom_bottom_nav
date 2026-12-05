@@ -1,0 +1,28 @@
+name: dimple_tab_bar
+description: >-
+  A liquid bottom tab bar: a glossy drop hops between dips in the bar,
+  squashes on landing and sends a ripple along the edge. Fully customizable.
+version: 0.1.0
+repository: https://github.com/workmehedi009-gif/some_animation_project/tree/main/dimple_tab_bar/packages/dimple_tab_bar
+issue_tracker: https://github.com/workmehedi009-gif/some_animation_project/issues
+topics:
+  - tab-bar
+  - bottom-navigation
+  - animation
+  - navigation
+  - ui
+
+environment:
+  sdk: ">=3.8.0 <4.0.0"
+  flutter: ">=3.32.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
