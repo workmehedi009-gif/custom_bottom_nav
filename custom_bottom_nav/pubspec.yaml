@@ -1,0 +1,24 @@
+name: glide_nav_bar
+description: "An animated Flutter bottom navigation bar with six styles: liquid glass, neon lens, bounce, neon wave, spotlight and floating button."
+version: 1.0.0
+homepage: https://github.com/workmehedi009-gif/some_animation_project
+repository: https://github.com/workmehedi009-gif/some_animation_project
+issue_tracker: https://github.com/workmehedi009-gif/some_animation_project/issues
+topics:
+  - navigation
+  - animation
+  - ui
+  - bottom-navigation-bar
+
+environment:
+  sdk: ^3.5.0
+  flutter: ">=3.24.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
